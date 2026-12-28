@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { 
   MapPin, School, Clock, ShieldCheck, Car, Plane, 
   Users, Briefcase, GraduationCap, Building2, Home,
-  CheckCircle2, ArrowRight, Star, Phone
+  CheckCircle2, ArrowRight, Phone
 } from "lucide-react";
 import SEO from "../components/SEO.jsx";
 import PageHero from "../components/PageHero.jsx";
@@ -125,8 +125,8 @@ export default function BahriaEnclave() {
               <Phone size={16} /> Call {PHONE_NUMBER}
             </a>
             <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 8, color: "var(--text-muted)", fontSize: 14 }}>
-              <Star size={16} fill="var(--gold)" color="var(--gold)" />
-              <span>Trusted by 500+ Bahria Enclave families</span>
+              <MapPin size={16} color="var(--gold)" />
+              <span>Serving Bahria Enclave</span>
             </div>
           </div>
         </div>

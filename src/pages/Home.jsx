@@ -23,7 +23,7 @@ import CTA from "../components/CTA.jsx";
 import { services, whyChooseUs, howItWorks } from "../data/services.js";
 import { locations } from "../data/locations.js";
 import { vehicles, featuredVehicleIds } from "../data/vehicles.js";
-import { buildWhatsAppLink } from "../config.js";
+import { buildWhatsAppLink, PHONE_NUMBER_TEL } from "../config.js";
 
 const icons = { ShieldCheck, UserCheck, CalendarClock, MapPinned };
 
@@ -53,7 +53,7 @@ export default function Home() {
           <div className="location-shortcuts__grid">
             
             {/* 1. BAHRIA ENCLAVE */}
-            <Link to="/rent-a-car-bahria-enclave-islamabad" className="loc-card">
+            <Link to="/rent-a-car-bahria-enclave" className="loc-card">
               <div 
                 className="loc-card__bg" 
                 style={{
@@ -203,16 +203,16 @@ export default function Home() {
           <div className="booking-hook">
             <div className="booking-hook__content">
               <div className="booking-hook__badge">
-                <Sparkles size={14} /> Limited Time Offer
+                <Sparkles size={14} /> Easy Booking
               </div>
-              <h2>Book Now & Get 10% Off Your First Ride</h2>
-              <p>Skip the paperwork. Contact us directly for special discounted rates on your first booking.</p>
+              <h2>Book Your Next Ride Today</h2>
+              <p>Contact us directly for vehicle availability and a confirmed quote for your journey.</p>
             </div>
             <div className="booking-hook__actions">
               <a href={buildWhatsAppLink()} target="_blank" rel="noopener noreferrer" className="btn-wa">
                 <MessageCircle size={18} /> WhatsApp Now
               </a>
-              <a href="tel:+923125555555" className="btn-call">
+              <a href={`tel:${PHONE_NUMBER_TEL}`} className="btn-call">
                 <Phone size={18} /> Call Live Dispatch
               </a>
             </div>

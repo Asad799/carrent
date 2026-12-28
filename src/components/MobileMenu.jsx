@@ -74,6 +74,9 @@ export default function MobileMenu({ onClose, servicesLinks, locationLinks }) {
         <NavLink to="/about" className="mobile-link" onClick={onClose}>
           About Us
         </NavLink>
+        <NavLink to="/blog" className="mobile-link" onClick={onClose}>
+          Blog
+        </NavLink>
         <NavLink to="/contact" className="mobile-link" onClick={onClose}>
           Contact Us
         </NavLink>

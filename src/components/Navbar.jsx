@@ -93,6 +93,12 @@ export default function Navbar() {
               About Us
             </NavLink>
             <NavLink
+              to="/blog"
+              className={({ isActive }) => `nav-link${isActive ? " active" : ""}`}
+            >
+              Blog
+            </NavLink>
+            <NavLink
               to="/contact"
               className={({ isActive }) => `nav-link${isActive ? " active" : ""}`}
             >

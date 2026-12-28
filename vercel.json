@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/rent-a-car-bahria-enclave-islamabad",
+      "destination": "/rent-a-car-bahria-enclave",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

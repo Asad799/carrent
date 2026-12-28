@@ -1,6 +1,6 @@
-import { ChevronRight, ShieldCheck, Sparkles, CalendarCheck, Phone, MessageCircle, Star } from "lucide-react";
+import { ChevronRight, ShieldCheck, Sparkles, CalendarCheck, Phone, MessageCircle } from "lucide-react";
 import PlateBadge from "./PlateBadge.jsx";
-import { buildWhatsAppLink } from "../config.js";
+import { buildWhatsAppLink, PHONE_NUMBER_TEL } from "../config.js";
 
 const trustItems = [
   { icon: ShieldCheck, label: "Verified Drivers" },
@@ -31,12 +31,8 @@ export default function Hero() {
         <div className="hero__top-badges">
           <PlateBadge>ISB • RAWALPINDI</PlateBadge>
           <div className="hero__rating">
-            <Star size={14} fill="currentColor" />
-            <Star size={14} fill="currentColor" />
-            <Star size={14} fill="currentColor" />
-            <Star size={14} fill="currentColor" />
-            <Star size={14} fill="currentColor" />
-            <span>Trusted by 500+ Customers</span>
+            <ShieldCheck size={14} />
+            <span>Serving Islamabad &amp; Rawalpindi</span>
           </div>
         </div>
 
@@ -54,7 +50,7 @@ export default function Hero() {
           <a href={buildWhatsAppLink()} target="_blank" rel="noopener noreferrer" className="btn btn-gold btn-lg">
             <MessageCircle size={18} /> Book on WhatsApp
           </a>
-          <a href="tel:+923125555555" className="btn btn-outline-dark btn-lg">
+          <a href={`tel:${PHONE_NUMBER_TEL}`} className="btn btn-outline-dark btn-lg">
             <Phone size={18} /> Call Now
           </a>
         </div>

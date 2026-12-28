@@ -1,4 +1,4 @@
-import { Phone, MessageCircle, Mail, MapPin } from "lucide-react";
+import { Phone, MessageCircle, MapPin } from "lucide-react";
 import SEO from "../components/SEO.jsx";
 import PageHero from "../components/PageHero.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
@@ -7,7 +7,7 @@ import FAQ from "../components/FAQ.jsx";
 import {
   PHONE_NUMBER,
   PHONE_NUMBER_TEL,
-  EMAIL,
+  WHATSAPP_DISPLAY,
   GOOGLE_MAPS_EMBED,
   buildWhatsAppLink,
   SERVICE_AREAS,
@@ -52,17 +52,8 @@ export default function Contact() {
                   <div>
                     <h4>WhatsApp</h4>
                     <a href={buildWhatsAppLink()} target="_blank" rel="noopener noreferrer">
-                      {PHONE_NUMBER}
+                      {WHATSAPP_DISPLAY}
                     </a>
-                  </div>
-                </div>
-                <div className="contact-info__item">
-                  <div className="contact-info__icon">
-                    <Mail size={19} />
-                  </div>
-                  <div>
-                    <h4>Email</h4>
-                    <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
                   </div>
                 </div>
                 <div className="contact-info__item">

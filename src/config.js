@@ -6,11 +6,13 @@
 export const BUSINESS_NAME = "Asad Rent a Car";
 export const BUSINESS_TAGLINE = "Rent a Car & Pick and Drop, Islamabad";
 
-// Replace with your real numbers (country code, no + or spaces, e.g. 923001234567)
+// Contact numbers: WhatsApp in international format; call in local and international formats.
 export const WHATSAPP_NUMBER = "923105292820";
+export const WHATSAPP_DISPLAY = "0310 5292820";
 export const PHONE_NUMBER = "0340 5720409";
 export const PHONE_NUMBER_TEL = "+923405720409";
-export const EMAIL = "book@asadrentacar.com";
+// Email is hidden until the owner confirms a real business address.
+export const EMAIL = "";
 
 export const GOOGLE_MAPS_LINK = "https://maps.google.com/?q=Islamabad,Pakistan";
 export const GOOGLE_MAPS_EMBED =
@@ -18,7 +20,7 @@ export const GOOGLE_MAPS_EMBED =
 
 export const SERVICE_AREAS = ["Islamabad", "Bahria Enclave Islamabad", "Park View City Islamabad"];
 
-export const CANONICAL_BASE = "https://www.asadrentacar.com";
+export const CANONICAL_BASE = "https://asadrentacar.vercel.app";
 
 /**
  * Builds a wa.me link with a pre-filled, URL-encoded message.

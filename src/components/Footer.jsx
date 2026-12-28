@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { Phone, MessageCircle, Mail } from "lucide-react";
+import { Phone, MessageCircle } from "lucide-react";
 import {
   BUSINESS_NAME,
   PHONE_NUMBER,
   PHONE_NUMBER_TEL,
-  EMAIL,
   buildWhatsAppLink,
 } from "../config.js";
 
@@ -77,6 +76,7 @@ export default function Footer() {
               <li>
                 <Link to="/about">Islamabad</Link>
               </li>
+              <li><Link to="/blog">Travel Guides &amp; Blog</Link></li>
             </ul>
           </div>
 
@@ -99,14 +99,6 @@ export default function Footer() {
                   style={{ display: "flex", alignItems: "center", gap: 8 }}
                 >
                   <MessageCircle size={14} /> WhatsApp Booking
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`mailto:${EMAIL}`}
-                  style={{ display: "flex", alignItems: "center", gap: 8 }}
-                >
-                  <Mail size={14} /> {EMAIL}
                 </a>
               </li>
             </ul>
